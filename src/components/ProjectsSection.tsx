@@ -37,6 +37,14 @@ const projects: Project[] = [
     featured: true,
     type: "iot",
   },
+  {
+    title: "Developer Workspace System",
+    description: "An AI-powered full-stack application that analyzes source code architecture. Features a Next.js frontend with secure JWT authentication and a FastAPI Python backend that uses AST parsing and the Gemini AI API for code summarization.",
+    tags: ["Next.js", "FastAPI", "Python AST", "Gemini AI", "SQLite"],
+    github: "https://github.com/dulnindu123/developer-workspace",
+    featured: true,
+    type: "ai",
+  },
 
   {
     title: "Task Manager System",

@@ -21,6 +21,14 @@ interface Project {
 
 const projects: Project[] = [
   {
+    title: "Enterprise Database Cloud Backup & Multi-Module Monitoring",
+    description: "An enterprise-grade Zero-Trust hybrid database cloud backup and health monitoring ecosystem. Features client-side AES-256-GCM + RSA-4096 envelope encryption, dual GUI/CLI engines, Windows Session 0 service automation, DBCC CHECKDB & re-indexing suite, and real-time telemetry streaming to Google Sheets and Drive via serverless upload brokers.",
+    tags: ["Python", "SQL Server", "Zero-Trust Encryption", "Cloud Broker", "Google Drive API", "Google Sheets", "CLI/GUI"],
+    github: "https://github.com/dulnindu123/Database-Backup-Automation",
+    featured: true,
+    type: "system",
+  },
+  {
     title: "Smart Campus REST API",
     description: "A high-performance Java RESTful Web Service managing Smart Campus metadata and telemetry.",
     tags: ["Java", "JAX-RS", "Grizzly", "REST"],
@@ -30,8 +38,8 @@ const projects: Project[] = [
   },
   {
     title: "HelaDry IoT Dehydrator",
-    description: "Led the hardware-software integration for an IoT-based solar agricultural dehydrator. Featured a custom web interface for real-time telemetry and dehydration control.",
-    tags: ["IoT", "C/C++", "Firebase", "Dart"],
+    description: "Designed a sustainable, off-grid solar dehydrator aligning with Industry 5.0. Engineered ESP32 C++ firmware with I2C sensor hubs (BME280, HX711 weight sensors), LittleFS offline storage logging, and a Flutter companion app supporting BLE-to-Wi-Fi provisioning.",
+    tags: ["IoT", "Industry 5.0", "C/C++", "Flutter", "Firebase"],
     github: "https://github.com/dulnindu123/SDGP-HelaDry-CS154",
     demo: "https://heladry.com.lk/",
     featured: true,

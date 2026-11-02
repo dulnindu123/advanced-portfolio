@@ -9,7 +9,7 @@ const COMMANDS = {
   bio: "Dulnindu Saranga - Software Engineering Undergraduate. Passionate about AI, IoT, and Full-stack Web Development.",
   skills: "Languages: Java, Python, JS/TS, C/C++\nWeb: Next.js, React, WordPress, Elementor, Tailwind\nIoT: Arduino, Sensors, REST APIs",
   contact: "Email: dulla2850@gmail.com\nLinkedIn: linkedin.com/in/wkdsar\nGitHub: github.com/dulnindu123",
-  projects: "1. HelaDry IoT Dehydrator\n2. Smart Campus REST API\n3. Task Manager System",
+  projects: "1. Enterprise Database Cloud Backup Automation\n2. HelaDry IoT Dehydrator\n3. Developer Workspace System\n4. Smart Campus REST API",
   resume: "Redirecting to CV download...",
   clear: "CLEAR",
 };
@@ -41,7 +41,7 @@ export default function Terminal() {
       newHistory.push({ type: "output", content: COMMANDS[cmd as keyof typeof COMMANDS] });
       setHistory(newHistory);
       if (cmd === "resume") {
-        window.open("./cv.pdf", "_blank");
+        window.open("./W.K.Dulnindu_Saranga_CV.pdf", "_blank");
       }
     } else {
       newHistory.push({ type: "output", content: `Command not found: ${cmd}. Type 'help' for assistance.` });

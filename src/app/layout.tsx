@@ -13,6 +13,20 @@ const inter = Inter({
 export const metadata: Metadata = {
   title: "Dulnindu Saranga | Software Engineer",
   description: "Advanced Personal Portfolio of Dulnindu Saranga - Software Engineering Undergraduate, Full-Stack Developer, and AI Enthusiast.",
+  keywords: ["Dulnindu Saranga", "Dulla.404", "Software Engineer", "Full-Stack Developer", "IoT", "Next.js", "Portfolio", "Sri Lanka"],
+  authors: [{ name: "Dulnindu Saranga", url: "https://github.com/dulnindu123" }],
+  openGraph: {
+    title: "Dulnindu Saranga | Software Engineer",
+    description: "Software Engineering Undergraduate building backend systems, IoT solutions and modern web apps.",
+    url: "https://dulnindu123.github.io/advanced-portfolio/",
+    siteName: "Dulnindu Saranga",
+    type: "website",
+  },
+  twitter: {
+    card: "summary",
+    title: "Dulnindu Saranga | Software Engineer",
+    description: "Software Engineering Undergraduate building backend systems, IoT solutions and modern web apps.",
+  },
   icons: {
     icon: "./images/my logo.jpg",
   },

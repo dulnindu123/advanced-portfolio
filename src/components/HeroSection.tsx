@@ -49,6 +49,16 @@ export default function HeroSection() {
               <CreativeCode />
             </motion.div>
 
+            <motion.a
+              variants={itemVariants}
+              href="https://www.instagram.com/dulla.404"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-block mb-4 px-3 py-1 text-sm font-mono text-accent border border-accent/40 rounded-full hover:bg-accent/10 transition-colors"
+            >
+              @Dulla.404 · Error 404: Sleep not found 😴
+            </motion.a>
+
             <motion.h1 variants={itemVariants} className="text-5xl md:text-7xl font-black tracking-tighter mb-6 relative">
               <span className="relative z-10">I&apos;m Dulnindu</span> <br className="hidden md:block" />
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-accent to-purple-600 relative z-10">Saranga</span>

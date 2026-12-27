@@ -32,4 +32,10 @@ Pushes to `main` are built and deployed to GitHub Pages by the workflow in `.git
 
 ## Contact
 
-[GitHub](https://github.com/dulnindu123) | [Instagram](https://www.instagram.com/dulla.404)
+- GitHub: https://github.com/dulnindu123
+- LinkedIn: https://www.linkedin.com/in/wkdsar
+- X (Twitter): https://x.com/dulnindu
+- Instagram: https://www.instagram.com/dulla.404
+- Facebook: https://web.facebook.com/dulnindu.saranga.7/
+- YouTube: https://www.youtube.com/@Dulla-i7b
+- Portfolio: https://dulnindu123.github.io/advanced-portfolio/

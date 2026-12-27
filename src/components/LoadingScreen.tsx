@@ -19,26 +19,35 @@ export default function LoadingScreen() {
   ];
 
   useEffect(() => {
-    // Sequence the logs
-    bootLogs.forEach((log, index) => {
+    if (typeof window !== "undefined" && sessionStorage.getItem("dulla404_booted")) {
+      setLoading(false);
+      return;
+    }
+
+    // Sequence the logs quickly
+    const logTimers = bootLogs.map((log, index) =>
       setTimeout(() => {
         setLogs(prev => [...prev, log]);
-      }, index * 250);
-    });
+      }, index * 55)
+    );
 
-    // Progress bar simulation
+    // Snappy progress bar (~0.5s total)
     const interval = setInterval(() => {
       setProgress(prev => {
         if (prev >= 100) {
           clearInterval(interval);
-          setTimeout(() => setLoading(false), 500);
+          sessionStorage.setItem("dulla404_booted", "1");
+          setTimeout(() => setLoading(false), 120);
           return 100;
         }
-        return prev + 1;
+        return Math.min(100, prev + 5);
       });
     }, 20);
 
-    return () => clearInterval(interval);
+    return () => {
+      clearInterval(interval);
+      logTimers.forEach(clearTimeout);
+    };
   }, []);
 
   return (
@@ -46,13 +55,12 @@ export default function LoadingScreen() {
       {loading && (
         <motion.div
           initial={{ opacity: 1 }}
-          exit={{ 
+          exit={{
             opacity: 0,
-            scale: 1.1,
-            filter: "blur(20px)",
-            transition: { duration: 0.8, ease: "circOut" }
+            transition: { duration: 0.3, ease: "easeOut" }
           }}
-          className="fixed inset-0 z-[200] bg-[#050505] flex flex-col items-center justify-center font-mono overflow-hidden"
+          onClick={() => setLoading(false)}
+          className="fixed inset-0 z-[200] bg-[#050505] flex flex-col items-center justify-center font-mono overflow-hidden cursor-pointer"
         >
           {/* Animated Background Grid */}
           <div className="absolute inset-0 bg-[linear-gradient(to_right,#80808008_1px,transparent_1px),linear-gradient(to_bottom,#80808008_1px,transparent_1px)] bg-[size:40px_40px]"></div>
@@ -92,8 +100,8 @@ export default function LoadingScreen() {
               className="mb-8 inline-block"
             >
               <div className="relative font-mono font-black text-3xl sm:text-5xl md:text-6xl tracking-tight whitespace-nowrap" style={{ transformStyle: "preserve-3d" }}>
-                {Array.from({ length: 24 }, (_, idx) => {
-                  const z = -(24 - idx);
+                {Array.from({ length: 14 }, (_, idx) => {
+                  const z = -(14 - idx);
                   return (
                     <span
                       key={idx}

@@ -24,25 +24,25 @@ export default function LoadingScreen() {
       return;
     }
 
-    // Sequence the logs quickly
+    // Sequence the logs
     const logTimers = bootLogs.map((log, index) =>
       setTimeout(() => {
         setLogs(prev => [...prev, log]);
-      }, index * 55)
+      }, index * 140)
     );
 
-    // Snappy progress bar (~0.5s total)
+    // Balanced ~1.5s boot progress
     const interval = setInterval(() => {
       setProgress(prev => {
         if (prev >= 100) {
           clearInterval(interval);
           sessionStorage.setItem("dulla404_booted", "1");
-          setTimeout(() => setLoading(false), 120);
+          setTimeout(() => setLoading(false), 250);
           return 100;
         }
-        return Math.min(100, prev + 5);
+        return Math.min(100, prev + 2);
       });
-    }, 20);
+    }, 25);
 
     return () => {
       clearInterval(interval);

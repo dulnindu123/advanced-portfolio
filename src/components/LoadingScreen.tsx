@@ -19,30 +19,24 @@ export default function LoadingScreen() {
   ];
 
   useEffect(() => {
-    if (typeof window !== "undefined" && sessionStorage.getItem("dulla404_booted")) {
-      setLoading(false);
-      return;
-    }
-
     // Sequence the logs
     const logTimers = bootLogs.map((log, index) =>
       setTimeout(() => {
         setLogs(prev => [...prev, log]);
-      }, index * 140)
+      }, index * 220)
     );
 
-    // Balanced ~1.5s boot progress
+    // ~2.25s boot progress (click anywhere to skip)
     const interval = setInterval(() => {
       setProgress(prev => {
         if (prev >= 100) {
           clearInterval(interval);
-          sessionStorage.setItem("dulla404_booted", "1");
           setTimeout(() => setLoading(false), 250);
           return 100;
         }
-        return Math.min(100, prev + 2);
+        return prev + 1;
       });
-    }, 25);
+    }, 20);
 
     return () => {
       clearInterval(interval);

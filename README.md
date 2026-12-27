@@ -1,3 +1,5 @@
+![DULLA.404 Banner](./public/images/dulla404-banner.svg)
+
 # Dulnindu Saranga | Developer Portfolio
 
 Personal portfolio of Dulnindu Saranga, a software engineering undergraduate focused on backend systems, IoT and modern web applications.

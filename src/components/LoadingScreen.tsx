@@ -72,17 +72,55 @@ export default function LoadingScreen() {
             ))}
           </div>
 
-          {/* Center Logo/Name */}
-          <div className="relative z-10 text-center">
+          {/* Center 3D Logo */}
+          <div className="relative z-10 text-center px-4" style={{ perspective: "1000px" }}>
             <motion.div
-              initial={{ opacity: 0, y: 10 }}
-              animate={{ opacity: 1, y: 0 }}
-              className="mb-8"
+              initial={{ opacity: 0, scale: 0.92 }}
+              animate={{
+                opacity: 1,
+                scale: 1,
+                rotateY: [-18, 18, -18],
+                rotateX: [4, -4, 4],
+              }}
+              transition={{
+                opacity: { duration: 0.4 },
+                scale: { duration: 0.4 },
+                rotateY: { duration: 4.5, repeat: Infinity, ease: "easeInOut" },
+                rotateX: { duration: 3.5, repeat: Infinity, ease: "easeInOut" },
+              }}
+              style={{ transformStyle: "preserve-3d" }}
+              className="mb-8 inline-block"
             >
-              <h1 className="text-4xl md:text-6xl font-black tracking-tighter text-white">
-                DULNINDU <span className="text-accent">SARANGA</span>
-              </h1>
-              <div className="text-accent/50 text-xs tracking-[0.4em] uppercase mt-4">System Initializing</div>
+              <div className="relative font-mono font-black text-3xl sm:text-5xl md:text-6xl tracking-tight whitespace-nowrap" style={{ transformStyle: "preserve-3d" }}>
+                {Array.from({ length: 24 }, (_, idx) => {
+                  const z = -(24 - idx);
+                  return (
+                    <span
+                      key={idx}
+                      aria-hidden="true"
+                      className="absolute inset-0 flex items-center justify-center select-none pointer-events-none"
+                      style={{ transform: `translateZ(${z}px)` }}
+                    >
+                      <span className="text-[#1d3f8f]">&lt;</span>
+                      <span className="text-[#2b3a6b]">DULLA.</span>
+                      <span className="text-[#4a1a8a]">404</span>
+                      <span className="text-[#1d3f8f] ml-[0.28em]">/&gt;</span>
+                    </span>
+                  );
+                })}
+                <span className="relative flex items-center justify-center" style={{ transform: "translateZ(0px)" }}>
+                  <span className="text-accent">&lt;</span>
+                  <span className="text-white">DULLA.</span>
+                  <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-500 to-purple-600">404</span>
+                  <span className="text-accent ml-[0.28em]">/&gt;</span>
+                </span>
+              </div>
+              <div
+                className="text-slate-400 text-[10px] sm:text-xs tracking-[0.35em] uppercase mt-4"
+                style={{ transform: "translateZ(18px)" }}
+              >
+                Full-Stack • IoT • AI
+              </div>
             </motion.div>
 
             {/* Progress Container */}

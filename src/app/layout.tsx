@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     description: "Software Engineering Undergraduate building backend systems, IoT solutions and modern web apps.",
   },
   icons: {
-    icon: "./images/my logo.jpg",
+    icon: "./images/dulla404-icon.svg",
   },
 };
 

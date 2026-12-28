@@ -7,7 +7,7 @@ const experiences = [
   {
     role: "Associate Software Support Engineer (IE)",
     company: "Spil Labs",
-    period: "Present",
+    period: "Dec 1, 2026 - Present",
     badge: "Current",
     details:
       "Promoted to Associate Software Support Engineer (IE) following a 6-month internship, supporting software systems, troubleshooting issues, and collaborating with engineering teams.",
@@ -15,7 +15,7 @@ const experiences = [
   {
     role: "Intern Software Support Engineer (IE)",
     company: "Spil Labs",
-    period: "6-Month Internship",
+    period: "Jun 24, 2026 - Nov 30, 2026",
     badge: "Internship",
     details:
       "Completed a 6-month industrial internship as an Intern Software Support Engineer (IE), gaining hands-on experience in production software support, issue resolution, and system operations.",

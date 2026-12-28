@@ -38,14 +38,14 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${inter.variable} antialiased scroll-smooth`}>
-      <ThemeProvider>
-        <body className="min-h-screen bg-background text-foreground flex flex-col selection:bg-accent/30 selection:text-primary">
+    <html lang="en" suppressHydrationWarning className={`${inter.variable} antialiased scroll-smooth`}>
+      <body className="min-h-screen bg-background text-foreground flex flex-col selection:bg-accent/30 selection:text-primary">
+        <ThemeProvider>
           <LoadingScreen />
           <ScrollToTop />
           {children}
-        </body>
-      </ThemeProvider>
+        </ThemeProvider>
+      </body>
     </html>
   );
 }

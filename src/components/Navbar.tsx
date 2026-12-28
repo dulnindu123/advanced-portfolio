@@ -38,6 +38,9 @@ export default function Navbar() {
           <Link href="#about" className="text-sm font-medium text-secondary hover:text-primary transition-colors">
             About
           </Link>
+          <Link href="#experience" className="text-sm font-medium text-secondary hover:text-primary transition-colors">
+            Experience
+          </Link>
           <Link href="#projects" className="text-sm font-medium text-secondary hover:text-primary transition-colors">
             Projects
           </Link>
